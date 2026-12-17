@@ -1,0 +1,117 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\LabAdmin\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\LabAdmin\Desktop\securitymonitor
+plugins: platformdirs-4.15.1, cov-7.1.0
+collecting ... collected 81 items
+
+test_securitymonitor.py::test_schema PASSED                              [  1%]
+test_securitymonitor.py::test_rules PASSED                               [  2%]
+test_securitymonitor.py::test_invalid_rule[P1-0-300-1] PASSED            [  3%]
+test_securitymonitor.py::test_invalid_rule[P1-5-0-1] PASSED              [  4%]
+test_securitymonitor.py::test_invalid_rule[P3-4-900-1] PASSED            [  6%]
+test_securitymonitor.py::test_invalid_rule[P4-2-86400-1] PASSED          [  7%]
+test_securitymonitor.py::test_invalid_rule[P9-5-300-1] PASSED            [  8%]
+test_securitymonitor.py::test_invalid_rule[P1-5-300-2] PASSED            [  9%]
+test_securitymonitor.py::test_p1_threshold[4-0] PASSED                   [ 11%]
+test_securitymonitor.py::test_p1_threshold[5-1] PASSED                   [ 12%]
+test_securitymonitor.py::test_p1_threshold[6-1] PASSED                   [ 13%]
+test_securitymonitor.py::test_p1_window[300-1] PASSED                    [ 14%]
+test_securitymonitor.py::test_p1_window[301-0] PASSED                    [ 16%]
+test_securitymonitor.py::test_p2[9-0] PASSED                             [ 17%]
+test_securitymonitor.py::test_p2[10-1] PASSED                            [ 18%]
+test_securitymonitor.py::test_p3[19-5-0] PASSED                          [ 19%]
+test_securitymonitor.py::test_p3[20-4-0] PASSED                          [ 20%]
+test_securitymonitor.py::test_p3[20-5-1] PASSED                          [ 22%]
+test_securitymonitor.py::test_p4[1-True-1] PASSED                        [ 23%]
+test_securitymonitor.py::test_p4[86400-True-1] PASSED                    [ 24%]
+test_securitymonitor.py::test_p4[86401-True-0] PASSED                    [ 25%]
+test_securitymonitor.py::test_p4[1-False-0] PASSED                       [ 27%]
+test_securitymonitor.py::test_p5[2-0xc0000064-0] PASSED                  [ 28%]
+test_securitymonitor.py::test_p5[3-0xc0000064-1] PASSED                  [ 29%]
+test_securitymonitor.py::test_p5[3-0xc000006a-0] PASSED                  [ 30%]
+test_securitymonitor.py::test_duplicate_incidents PASSED                 [ 32%]
+test_securitymonitor.py::test_separate_sources PASSED                    [ 33%]
+test_securitymonitor.py::test_disabled_rule PASSED                       [ 34%]
+test_securitymonitor.py::test_whitelist PASSED                           [ 35%]
+test_securitymonitor.py::test_progressive_blocks PASSED                  [ 37%]
+test_securitymonitor.py::test_expiration PASSED                          [ 38%]
+test_securitymonitor.py::test_real_mock PASSED                           [ 39%]
+test_securitymonitor.py::test_simulation_never_blocks_real PASSED        [ 40%]
+test_securitymonitor.py::test_old_incident PASSED                        [ 41%]
+test_securitymonitor.py::test_auth PASSED                                [ 43%]
+test_securitymonitor.py::test_short_password PASSED                      [ 44%]
+test_securitymonitor.py::test_protected_ip[127.0.0.1] PASSED             [ 45%]
+test_securitymonitor.py::test_protected_ip[::1] PASSED                   [ 46%]
+test_securitymonitor.py::test_protected_ip[0.0.0.0] PASSED               [ 48%]
+test_securitymonitor.py::test_protected_ip[224.0.0.1] PASSED             [ 49%]
+test_securitymonitor.py::test_protected_ip[169.254.1.1] PASSED           [ 50%]
+test_securitymonitor.py::test_protected_ip[fe80::1%3] PASSED             [ 51%]
+test_securitymonitor.py::test_protected_ip[invalid] PASSED               [ 53%]
+test_securitymonitor.py::test_valid_ip PASSED                            [ 54%]
+test_securitymonitor.py::test_xml PASSED                                 [ 55%]
+test_securitymonitor.py::test_csv_safety[=1+1] PASSED                    [ 56%]
+test_securitymonitor.py::test_csv_safety[+1] PASSED                      [ 58%]
+test_securitymonitor.py::test_csv_safety[-1] PASSED                      [ 59%]
+test_securitymonitor.py::test_csv_safety[@SUM(A1)] PASSED                [ 60%]
+test_securitymonitor.py::test_csv_safety[  =1] PASSED                    [ 61%]
+test_securitymonitor.py::test_csv_safety[\ttext] PASSED                  [ 62%]
+test_securitymonitor.py::test_reports PASSED                             [ 64%]
+test_securitymonitor.py::test_audit_extended PASSED                      [ 65%]
+test_securitymonitor.py::test_monitor_cycle PASSED                       [ 66%]
+test_securitymonitor.py::test_monitor_error PASSED                       [ 67%]
+test_securitymonitor.py::test_collector_mock PASSED                      [ 69%]
+test_securitymonitor.py::test_firewall_commands_mock PASSED              [ 70%]
+test_securitymonitor.py::test_pdf_extended[events] PASSED                [ 71%]
+test_securitymonitor.py::test_pdf_extended[incidents] PASSED             [ 72%]
+test_securitymonitor.py::test_pdf_extended[blocks] PASSED                [ 74%]
+test_securitymonitor.py::test_pdf_extended[audit] PASSED                 [ 75%]
+test_securitymonitor.py::test_pdf_extended[summary] PASSED               [ 76%]
+test_securitymonitor.py::test_responder_failure PASSED                   [ 77%]
+test_securitymonitor.py::test_responder_disallowed PASSED                [ 79%]
+test_securitymonitor.py::test_responder_existing PASSED                  [ 80%]
+test_securitymonitor.py::test_whitelist_read PASSED                      [ 81%]
+test_securitymonitor.py::test_invalid_username PASSED                    [ 82%]
+test_securitymonitor.py::test_invalid_severity PASSED                    [ 83%]
+test_securitymonitor.py::test_missing_rule PASSED                        [ 85%]
+test_gui.py::test_dashboard PASSED                                       [ 86%]
+test_gui.py::test_modes PASSED                                           [ 87%]
+test_gui.py::test_monitor_controls PASSED                                [ 88%]
+test_gui.py::test_manual_analysis PASSED                                 [ 90%]
+test_gui.py::test_login_registration PASSED                              [ 91%]
+test_gui.py::test_login_lock PASSED                                      [ 92%]
+test_gui.py::test_login_cancel PASSED                                    [ 93%]
+test_gui.py::test_settings_whitelist PASSED                              [ 95%]
+test_gui.py::test_settings_rule PASSED                                   [ 96%]
+test_gui.py::test_export[csv] PASSED                                     [ 97%]
+test_gui.py::test_export[pdf] PASSED                                     [ 98%]
+test_gui.py::test_export_errors PASSED                                   [100%]C:\Users\LabAdmin\AppData\Local\Programs\Python\Python312\Lib\site-packages\coverage\inorout.py:577: CoverageWarning: Module main was never imported. (module-not-imported); see https://coverage.readthedocs.io/en/7.18.0/messages.html#warning-module-not-imported
+  self.warn(f"Module {pkg} was never imported.", slug="module-not-imported")
+
+
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+audit.py             22      8    64%   68-87
+auth.py              64     13    80%   162-173, 192-208
+collector.py         64      1    98%   169
+database.py          21      3    86%   19-24, 150
+detector.py         110      8    93%   16, 20-21, 30, 76-77, 289, 333
+firewall.py          48     11    77%   13-32, 134-136
+interface.py        338     34    90%   586, 689-694, 915-916, 981-983, 1034, 1099-1105, 1168-1173, 1177-1199, 1204-1232
+login_gui.py        136     14    90%   379-381, 430-436, 441-455
+monitor.py           50     11    78%   83-103
+reports.py          120     14    88%   233, 320, 336, 585-625
+reports_gui.py       49      0   100%
+responder.py        111     14    87%   24, 46, 68-70, 106-107, 133, 161-162, 273-278, 317
+rule_manager.py      34      5    85%   98-113
+rules.py             16      1    94%   53
+settings_gui.py     148     16    89%   222-224, 246, 255, 258, 289, 314, 317, 323-338, 353, 462
+whitelist.py         33      8    76%   72-87
+-----------------------------------------------
+TOTAL              1364    161    88%
+Coverage HTML written to dir htmlcov_production
+Coverage XML written to file coverage_production.xml
+============================= 81 passed in 15.86s =============================
